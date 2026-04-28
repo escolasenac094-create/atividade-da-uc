@@ -1,0 +1,15 @@
+/* Mudar cor de fundo */
+body {
+    background-color: #1e1e2f;
+
+    /* Mudar cor do texto */
+    color: white;
+
+    /* Alterar fonte */
+    font-family: Arial, sans-serif;
+}
+
+/* Centralizar o título */
+#titulo {
+    text-align: center;
+}
